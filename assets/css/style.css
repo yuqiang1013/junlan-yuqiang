@@ -476,3 +476,58 @@ p:last-child{margin-bottom:0;}
   .brand-text .cn{font-size:17px;}
   .brand-mark{width:34px;height:34px;}
 }
+
+/* ================= 律师肖像增强（俞强律师照片） ================= */
+.hero{background:linear-gradient(180deg,#132038 0%,#0e1a2b 48%,#0a1421 100%);}
+.hero .wrap{position:relative;}
+.hero-portrait{
+  margin:0;position:absolute;right:0;bottom:0;width:330px;
+  border:1px solid rgba(216,195,156,.34);
+  background:rgba(9,17,29,.6);
+  box-shadow:0 32px 70px -34px rgba(0,0,0,.92);
+  overflow:hidden;
+}
+.hero-portrait img{display:block;width:100%;height:auto;}
+.hero-portrait .hp-cap{
+  padding:12px 14px;text-align:center;
+  font-size:11.5px;letter-spacing:.2em;color:rgba(216,195,156,.95);
+  background:rgba(9,17,29,.9);border-top:1px solid rgba(216,195,156,.2);
+}
+.hero-portrait{position:static;width:min(248px,58%);margin:0 0 36px;}
+@media (min-width:1180px){
+  .hero > .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:48px;}
+  .hero-portrait{flex:0 0 330px;width:330px;margin:0;}
+}
+
+/* 律师简介页侧栏照片 */
+.side-card .photo img{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;object-position:50% 14%;z-index:0;
+}
+.side-card .photo::after{
+  content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(9,17,29,0) 52%,rgba(9,17,29,.86) 100%);
+}
+.side-card .photo::before{z-index:3;}
+.side-card .photo .cap{z-index:2;}
+
+/* 联系页律师卡 */
+.contact-lawyer{
+  display:flex;align-items:center;gap:18px;
+  padding:18px 20px;margin-bottom:22px;
+  border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);
+}
+.contact-lawyer img{
+  width:84px;height:84px;flex:0 0 auto;
+  object-fit:cover;object-position:50% 14%;border-radius:50%;
+  border:2px solid var(--gold-soft);
+}
+.contact-lawyer .cl-text{display:flex;flex-direction:column;gap:4px;}
+.contact-lawyer .cl-text strong{font-family:var(--serif);font-size:19px;letter-spacing:.06em;color:var(--ink);}
+.contact-lawyer .cl-text span{font-size:12.5px;color:var(--muted);line-height:1.6;}
+
+@media (max-width:560px){
+  .hero-portrait{width:min(230px,58%);}
+  .contact-lawyer{padding:16px;gap:14px;}
+  .contact-lawyer img{width:70px;height:70px;}
+}
